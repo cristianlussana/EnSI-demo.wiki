@@ -1,5 +1,5 @@
 * [[Introduction|Home]]
 * [[Installation]]
-* [[EnSI 2D]]
-  - [[Precipitation]]
-  - [[Temperature]]
+* [[EnSI 2D Results|Ensi 2D]]
+  - [[Precipitation|Ensi 2D P]]
+  - [[Temperature|Ensi 2D T]]
