@@ -1,3 +1,7 @@
+### EnSI: Analysis over a one-dimensional cross-section ### 
+
+In this section, we present the equivalents of Figure 6 from the paper, but for observation times other than August 7, 2023, 10:00 UTC. Specifically, figures for all time steps from 01:00 UTC to 23:00 UTC are shown.
+
 [Temperature at 2023-08-07 01:00 UTC](#temperature-at-2023-08-07-0100-utc)<br>
 [Temperature at 2023-08-07 02:00 UTC](#temperature-at-2023-08-07-0200-utc)<br>
 [Temperature at 2023-08-07 03:00 UTC](#temperature-at-2023-08-07-0300-utc)<br>
